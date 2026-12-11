@@ -1,0 +1,10 @@
+{
+  "name": "guimaras-island-tourism-system",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix \"Guimaras Island Province\" run dev",
+    "build": "npm --prefix \"Guimaras Island Province\" run build",
+    "preview": "npm --prefix \"Guimaras Island Province\" run preview",
+    "astro": "npm --prefix \"Guimaras Island Province\" run astro"
+  }
+}
